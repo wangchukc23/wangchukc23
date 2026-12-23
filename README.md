@@ -4,7 +4,7 @@
   Business Analytics &nbsp;·&nbsp; Data Science &nbsp;·&nbsp; AI Engineering
 </p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/cheki-wangchuk-13680230a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/cheki-wangchuk5876/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="Connect on LinkedIn"></a>
   <a href="https://github.com/wangchukc23?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D192B?style=flat-square&logo=github&logoColor=white" alt="Explore GitHub repositories"></a>
   <img src="https://img.shields.io/badge/Location-New%20York%2C%20USA-168B91?style=flat-square" alt="Based in New York, USA">
 </p>
@@ -18,6 +18,7 @@ I am a business analytics professional and researcher with a Master of Science i
 I develop end-to-end analytical solutions, from data integration and validation to predictive modeling, explainable AI, interactive dashboards and executive decision support. I am particularly interested in making AI-driven insights interpretable, reliable and actionable.
 
 **Professional focus:** Business Intelligence · Data Analytics · Data Science · AI Engineering · Machine Learning · Data Engineering · Decision Intelligence
+
 ## Professional Experience
 
 ### Assistant International Marketing Business Analyst
@@ -50,6 +51,7 @@ January 2020 – June 2020
 
 - Applied mathematical and statistical modeling techniques to support financial risk analysis under the guidance of senior analysts.
 - Conducted data analysis, forecasting, and trend evaluation to support risk assessment and analytical decision-making.
+
 ## Featured Projects
 
 | Project | Business problem and solution |
@@ -79,16 +81,29 @@ January 2020 – June 2020
   <img src="https://img.shields.io/badge/XGBoost-0D192B?style=flat-square" alt="XGBoost">
   <img src="https://img.shields.io/badge/SHAP-168B91?style=flat-square" alt="SHAP">
   <img src="https://img.shields.io/badge/Streamlit-168B91?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/SAS-0D192B?style=flat-square" alt="SAS">
+  <img src="https://img.shields.io/badge/IBM_SPSS-0D192B?style=flat-square" alt="SPSS">
+  <img src="https://img.shields.io/badge/Minitab-0D192B?style=flat-square" alt="Minitab">
+  <img src="https://img.shields.io/badge/Jamovi-0D192B?style=flat-square" alt="Jamovi">
+  <img src="https://img.shields.io/badge/SAP-168B91?style=flat-square&logo=sap&logoColor=white" alt="SAP">
+  <img src="https://img.shields.io/badge/DuckDB-168B91?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB">
+  <img src="https://img.shields.io/badge/SQLite-0D192B?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-0D192B?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-| Domain | Tools and capabilities |
+| Domain | Tools and Technical Capabilities |
 | :--- | :--- |
-| **Programming & statistical computing** | Python, R, SQL, Jupyter Notebook, pandas, NumPy, SciPy, statsmodels |
-| **Business intelligence & visualization** | Power BI, DAX, Tableau, Microsoft Excel, Power Query, Plotly, Matplotlib |
-| **Data engineering & databases** | SQLite, DuckDB, relational data modeling, ETL pipelines, analytical SQL, data profiling, data validation |
-| **Machine learning & AI** | scikit-learn, XGBoost, classification, regression, predictive modeling, model evaluation, explainable AI, SHAP |
-| **Mathematics & decision analytics** | Statistical inference, mathematical modeling, optimization, scenario analysis, risk assessment |
-| **Development & delivery** | Git, GitHub, Streamlit, analytical application development, reproducible workflows, technical documentation |
+| **Programming & Scientific Computing** | Python, R, SQL, pandas, NumPy, SciPy, Jupyter Notebook |
+| **Statistical Computing & Econometrics** | SAS, IBM SPSS Statistics, Minitab, Jamovi, statsmodels, Hypothesis Testing, Regression Analysis |
+| **Business Intelligence & Reporting** | Power BI, Tableau, Advanced Microsoft Excel, DAX, Power Query, PivotTables, KPI Development |
+| **Artificial Intelligence & Machine Learning** | scikit-learn, XGBoost, Reinforcement Learning, Supervised Learning, Unsupervised Learning, Predictive Modeling, Model Evaluation |
+| **Explainable AI & Responsible AI** | SHAP, Feature Importance, Model Interpretability, Human–AI Collaboration |
+| **Data Engineering & Databases** | SQLite, DuckDB, Relational Data Modeling, ETL Pipelines, SQL Analytics, Database Design, Data Integration |
+| **Data Governance & Quality Assurance** | Data Profiling, Data Validation, Data Integrity, Data Cleansing, Quality Controls |
+| **Enterprise Systems & Business Analytics** | SAP, Enterprise Analytics, Financial Analytics, Operational Analytics, Supply Chain Analytics |
+| **Advanced Analytics & Mathematical Modeling** | Statistical Inference, Forecasting, Optimization, Simulation Modeling, Risk Assessment, Scenario Analysis |
+| **Data Visualization & Application Development** | Matplotlib, Seaborn, Plotly, Streamlit, Interactive Dashboards |
+| **Development & Deployment** | Git, GitHub, Virtual Environments, Render, Reproducible Workflows, Technical Documentation |
 
 ## Research & Innovation
 
@@ -117,7 +132,7 @@ Sherubtse College, Royal University of Bhutan · Bhutan · 2022
 
 I welcome conversations about analytics, AI engineering, applied research and opportunities to build solutions that deliver measurable business value.
 
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/cheki-wangchuk-13680230a/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/cheki-wangchuk5876/)
 - **GitHub:** [Explore my repositories](https://github.com/wangchukc23?tab=repositories)
 
 ---
