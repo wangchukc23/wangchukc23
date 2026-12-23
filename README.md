@@ -18,7 +18,38 @@ I am a business analytics professional and researcher with a Master of Science i
 I develop end-to-end analytical solutions, from data integration and validation to predictive modeling, explainable AI, interactive dashboards and executive decision support. I am particularly interested in making AI-driven insights interpretable, reliable and actionable.
 
 **Professional focus:** Business Intelligence · Data Analytics · Data Science · AI Engineering · Machine Learning · Data Engineering · Decision Intelligence
+## Professional Experience
 
+### Assistant International Marketing Business Analyst
+**SD GLOBALEDU LLC | New York, USA**  
+May 2026 – Present
+
+- Analyze recruitment, enrollment, marketing, and client-service data to support strategic business decisions.
+- Develop analytical reports, performance metrics, and actionable insights to strengthen recruitment pipelines and operational efficiency.
+- Collaborate with cross-functional stakeholders to align business operations with organizational objectives.
+
+### Graduate Capstone Project Analyst
+**Partners in Change | Midland, Michigan, USA**  
+September 2025 – December 2025
+
+- Developed an explainable AI-powered decision-support application for financial forecasting, cash flow management, and operational optimization.
+- Applied reinforcement learning, experimental analysis, and simulation modeling to evaluate alternative business strategies under uncertainty.
+- Developed interactive dashboards and generated data-driven recommendations.
+
+### Assistant Analytics Manager
+**May-I Private Limited | Thimphu, Bhutan**  
+October 2022 – December 2024
+
+- Analyzed operational and customer data to identify business performance improvement opportunities.
+- Developed automated Power BI dashboards and analytical reporting workflows to improve operational visibility and reduce manual reporting.
+- Delivered actionable insights to clients, management, and cross-functional stakeholders to support evidence-based decision-making.
+
+### Actuarial Analyst Intern
+**Druk Infinity Technology | Thimphu, Bhutan**  
+January 2020 – June 2020
+
+- Applied mathematical and statistical modeling techniques to support financial risk analysis under the guidance of senior analysts.
+- Conducted data analysis, forecasting, and trend evaluation to support risk assessment and analytical decision-making.
 ## Featured Projects
 
 | Project | Business problem and solution |
