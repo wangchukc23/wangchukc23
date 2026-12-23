@@ -80,7 +80,7 @@ Northwood University · United States · 2025
 **Bachelor of Science in Mathematics**  
 Sherubtse College, Royal University of Bhutan · Bhutan · 2022
 
-**Academic recognition:** Sherubtse Academic Excellence Award
+**Academic recognition:** Recipient of the Certificate of Academic Excellence from His Majesty the King of Bhutan.
 
 ## Professional Connections
 
